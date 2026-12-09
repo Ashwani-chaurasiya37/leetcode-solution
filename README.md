@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0231-power-of-two) |
 | [1201-ugly-number-iii](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -237,4 +238,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
