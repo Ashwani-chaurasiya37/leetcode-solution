@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
 | [0518-coin-change-ii](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0518-coin-change-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1352-product-of-the-last-k-numbers) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -104,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1357-apply-discount-every-n-orders) |
 | [2301-match-substring-after-replacement](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
@@ -156,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -239,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
 ## Recursion
 |  |
 | ------- |
