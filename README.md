@@ -229,4 +229,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0191-number-of-1-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
