@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1357-apply-discount-every-n-orders) |
 | [2301-match-substring-after-replacement](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
@@ -247,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0338-counting-bits) |
+| [0389-find-the-difference](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0389-find-the-difference) |
 ## Recursion
 |  |
 | ------- |
