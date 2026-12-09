@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0338-counting-bits) |
 | [0518-coin-change-ii](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0518-coin-change-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0338-counting-bits) |
 ## Recursion
 |  |
 | ------- |
