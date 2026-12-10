@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0832-flipping-an-image) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0268-missing-number) |
 | [0518-coin-change-ii](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0518-coin-change-ii) |
 | [0645-set-mismatch](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0645-set-mismatch) |
+| [0832-flipping-an-image](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0832-flipping-an-image) |
 | [1202-smallest-string-with-swaps](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1357-apply-discount-every-n-orders) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0832-flipping-an-image) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
@@ -257,8 +260,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0476-number-complement) |
 | [0645-set-mismatch](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0645-set-mismatch) |
+| [0832-flipping-an-image](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0832-flipping-an-image) |
 ## Recursion
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0231-power-of-two) |
+## Matrix
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
