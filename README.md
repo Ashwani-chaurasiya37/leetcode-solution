@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3701-compute-alternating-sum](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3701-compute-alternating-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Prefix Sum
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -290,4 +293,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/0832-flipping-an-image) |
 | [1992-find-all-groups-of-farmland](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ashwani-chaurasiya37/leetcode-solution/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
